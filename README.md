@@ -2,26 +2,26 @@
 
 ## Dashboard Preview
 
-![HR Analytics Dashboard](image/dashboard.png)
+![HR Analytics Dashboard](image/Screenshot.png)
 
 ## About This Project
-I created this HR Analytics Dashboard in Power BI to understand employee attrition patterns and workforce trends. The dashboard provides insights into employee demographics, department-wise attrition, job satisfaction, and retention metrics, helping HR teams make informed decisions .
+
+I created this HR Analytics Dashboard in Power BI to understand employee attrition patterns and workforce trends. The dashboard provides insights into employee demographics, department-wise attrition, job satisfaction, and retention metrics, helping HR teams make informed decisions.
 
 ## Project Objectives
 
- Analyze employee attrition trends.
- Identify departments with higher employee turnover.
- Understand workforce demographics.
- Evaluate job satisfaction across different job roles.
- Support data-driven HR decision-making.
+* Analyze employee attrition trends.
+* Identify departments with higher employee turnover.
+* Understand workforce demographics.
+* Evaluate job satisfaction across different job roles.
+* Support data-driven HR decision-making.
 
 ## Tools Used
 
- Power BI
- Power Query
- DAX
- Data Modeling
-
+* Power BI
+* Power Query
+* DAX
+* Data Modeling
 
 ## Dashboard Features
 
